@@ -1,0 +1,11 @@
+com\example\musicfx\model\MusicTrack.class
+com\example\musicfx\model\Playable.class
+com\example\musicfx\service\AudioPlayer.class
+com\example\musicfx\model\Playlist.class
+com\example\musicfx\db\JDBCDatabase.class
+com\example\musicfx\model\AdvancedPlaylist.class
+com\example\musicfx\utils\FileIO.class
+com\example\musicfx\service\PlaybackThread.class
+com\example\musicfx\model\PlaybackException.class
+com\example\musicfx\MainApp.class
+com\example\musicfx\ui\Controller.class
