@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.musicfx.ui.Controller"
+      stylesheets="@styles.css">
+
+    <HBox spacing="10">
+        <Button text="Load Tracks From DB" onAction="#loadTracks"/>
+        <Button text="Add Track" onAction="#addTrack"/>
+        <Button text="Delete Track" onAction="#deleteTrack"/>
+    </HBox>
+    <ListView fx:id="trackList"/>
+
+    <HBox spacing="10">
+        <Button text="Play" onAction="#playTrack"/>
+        <Button text="Pause" onAction="#pauseTrack"/>
+        <Button text="Resume" onAction="#resumeTrack"/>
+        <Button text="Stop" onAction="#stopTrack"/>
+    </HBox>
+</VBox>
